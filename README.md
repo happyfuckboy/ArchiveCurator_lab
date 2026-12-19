@@ -2,7 +2,7 @@
 
 **쌓인 영상 폴더를, 중복 빼고 분류해서, 바로 꺼내 보는 Windows 프로그램**
 
-[내려받기](https://github.com/happyfuckboy/ArchiveCurator_lab/releases/latest) · [English](#english)
+[내려받기](https://github.com/happyfuckboy/ArchiveCurator_lab/releases/latest) · [English](README.en.md)
 
 ![감상](images/watch.jpg)
 
@@ -114,10 +114,3 @@ Windows 10/11 64비트 · 설치 과정 없음 · 지울 때는 프로그램 폴
 
 ## 함께 든 것
 mpv (LGPL) · FFmpeg (LGPL) · Galmuri11 · 나눔고딕 (OFL). 라이선스 전문은 각 폴더와 설정 → 정보 탭에 있습니다.
-
----
-
-## English
-**Organize and watch your video library on Windows.** Five tabs: **Watch** (play what you kept), **Review** (drag right to keep, left to trash), **Compare** (find duplicates by picture and sound), **Intake** (choose folders and move in one go; subtitles follow), **Library** (everything in one table). Press **?** in the app for the steps of the current tab. Removed files go to a temporary trash folder on the same drive. Your database stays on your PC (`%APPDATA%\ArchiveCurator`).
-
-Download the zip from [Releases](https://github.com/happyfuckboy/ArchiveCurator_lab/releases/latest), unzip, and run `ArchiveCurator.exe`. If "Windows protected your PC" appears, choose **More info → Run anyway** (unsigned app). Korean and English UI.
