@@ -43,6 +43,12 @@ In the app, the **?** button at the top shows the steps for the current tab.
 
 Buttons: scope (list / library) · play mode (random / in order / repeat one) · previous · play · next · trash · undo · close · speed · subtitles (CC) · fullscreen
 
+**Make Korean subtitles** (2.1): choose it from the subtitle (CC) button and the app listens to the speech and writes a Korean subtitle file. Japanese, English and Chinese speech only. It downloads about 2 GB once, then runs entirely on your PC. Needs an NVIDIA graphics card (4 GB+ video memory). Not tested on AMD.
+
+**Turn on-screen text into tags** (2.1): click a tag line of the video that is playing and text burned into the picture shows up as suggestions.
+
+Hold **Alt and drag up or down** on the video to move the subtitles.
+
 ## Skim
 
 ![Skim](images/en/review.jpg)
